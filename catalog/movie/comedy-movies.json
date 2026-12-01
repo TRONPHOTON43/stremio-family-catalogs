@@ -121,126 +121,6 @@
       ]
     },
     {
-      "id": "tt0087332",
-      "type": "movie",
-      "name": "Ghostbusters",
-      "poster": "https://images.metahub.space/poster/medium/tt0087332/img",
-      "posterShape": "poster",
-      "releaseInfo": "1984",
-      "description": "Who you gonna call?",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0091042",
-      "type": "movie",
-      "name": "Ferris Bueller's Day Off",
-      "poster": "https://images.metahub.space/poster/medium/tt0091042/img",
-      "posterShape": "poster",
-      "releaseInfo": "1986",
-      "description": "Life moves pretty fast\u2026",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0094737",
-      "type": "movie",
-      "name": "Big",
-      "poster": "https://images.metahub.space/poster/medium/tt0094737/img",
-      "posterShape": "poster",
-      "releaseInfo": "1988",
-      "description": "Tom Hanks wakes up thirty.",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0103241",
-      "type": "movie",
-      "name": "What About Bob?",
-      "poster": "https://images.metahub.space/poster/medium/tt0103241/img",
-      "posterShape": "poster",
-      "releaseInfo": "1991",
-      "description": "Bill Murray takes baby steps \u2014 into his therapist's vacation.",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0105417",
-      "type": "movie",
-      "name": "Sister Act",
-      "poster": "https://images.metahub.space/poster/medium/tt0105417/img",
-      "posterShape": "poster",
-      "releaseInfo": "1992",
-      "description": "Whoopi hides out in a convent choir.",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0111070",
-      "type": "movie",
-      "name": "The Santa Clause",
-      "poster": "https://images.metahub.space/poster/medium/tt0111070/img",
-      "posterShape": "poster",
-      "releaseInfo": "1994",
-      "description": "Tim Allen accidentally becomes Santa.",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0116483",
-      "type": "movie",
-      "name": "Happy Gilmore",
-      "poster": "https://images.metahub.space/poster/medium/tt0116483/img",
-      "posterShape": "poster",
-      "releaseInfo": "1996",
-      "description": "A hockey player takes up golf.",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0119654",
-      "type": "movie",
-      "name": "Men in Black",
-      "poster": "https://images.metahub.space/poster/medium/tt0119654/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "description": "Here come the Men in Black.",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0212338",
-      "type": "movie",
-      "name": "Meet the Parents",
-      "poster": "https://images.metahub.space/poster/medium/tt0212338/img",
-      "posterShape": "poster",
-      "releaseInfo": "2000",
-      "description": "Ben Stiller vs. De Niro's circle of trust.",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tt0126029",
-      "type": "movie",
-      "name": "Shrek",
-      "poster": "https://images.metahub.space/poster/medium/tt0126029/img",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "description": "An ogre, a donkey, and a fairy-tale remix.",
-      "genres": [
-        "Comedy"
-      ]
-    },
-    {
       "id": "tt0080487",
       "type": "movie",
       "name": "Caddyshack",
@@ -344,6 +224,66 @@
       "name": "Zoolander",
       "poster": "https://images.metahub.space/poster/medium/tt0196229/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt0080455",
+      "name": "The Blues Brothers",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0080455/img"
+    },
+    {
+      "id": "tt0098536",
+      "name": "Turner & Hooch",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0098536/img"
+    },
+    {
+      "id": "tt0099938",
+      "name": "Kindergarten Cop",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0099938/img"
+    },
+    {
+      "id": "tt0101587",
+      "name": "City Slickers",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0101587/img"
+    },
+    {
+      "id": "tt0105793",
+      "name": "Wayne's World",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0105793/img"
+    },
+    {
+      "id": "tt0095705",
+      "name": "The Naked Gun: From the Files of Police Squad!",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0095705/img"
+    },
+    {
+      "id": "tt0094012",
+      "name": "Spaceballs",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0094012/img"
+    },
+    {
+      "id": "tt0107977",
+      "name": "Robin Hood: Men in Tights",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0107977/img"
+    },
+    {
+      "id": "tt0092086",
+      "name": "The Three Amigos",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0092086/img"
+    },
+    {
+      "id": "tt0091541",
+      "name": "The Money Pit",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0091541/img"
     }
   ]
 }

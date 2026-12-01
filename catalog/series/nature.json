@@ -131,130 +131,6 @@
       ]
     },
     {
-      "id": "tt1458521",
-      "type": "series",
-      "name": "South Pacific",
-      "poster": "https://images.metahub.space/poster/medium/tt1458521/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "description": "The ocean's strangest islands.",
-      "genres": [
-        "Documentary",
-        "Nature"
-      ]
-    },
-    {
-      "id": "tt1842793",
-      "type": "series",
-      "name": "Madagascar",
-      "poster": "https://images.metahub.space/poster/medium/tt1842793/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "description": "The island that evolution built alone.",
-      "genres": [
-        "Documentary",
-        "Nature"
-      ]
-    },
-    {
-      "id": "tt1806234",
-      "type": "series",
-      "name": "Human Planet",
-      "poster": "https://images.metahub.space/poster/medium/tt1806234/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "description": "How people survive in Earth's wildest places.",
-      "genres": [
-        "Documentary",
-        "Nature"
-      ]
-    },
-    {
-      "id": "tt2571774",
-      "type": "series",
-      "name": "Africa",
-      "poster": "https://images.metahub.space/poster/medium/tt2571774/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "description": "Attenborough tours a continent of extremes.",
-      "genres": [
-        "Documentary",
-        "Nature"
-      ]
-    },
-    {
-      "id": "tt5167198",
-      "type": "series",
-      "name": "The Hunt",
-      "poster": "https://images.metahub.space/poster/medium/tt5167198/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "description": "Predator vs. prey, filmed like a thriller.",
-      "genres": [
-        "Documentary",
-        "Nature"
-      ]
-    },
-    {
-      "id": "tt11497922",
-      "type": "series",
-      "name": "Night on Earth",
-      "poster": "https://images.metahub.space/poster/medium/tt11497922/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "description": "Wildlife after dark, in living color.",
-      "genres": [
-        "Documentary",
-        "Nature"
-      ]
-    },
-    {
-      "id": "tt16986646",
-      "type": "series",
-      "name": "The Green Planet",
-      "poster": "https://images.metahub.space/poster/medium/tt16986646/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "description": "Plants get their own Planet Earth.",
-      "genres": [
-        "Documentary",
-        "Nature"
-      ]
-    },
-    {
-      "id": "tt10324164",
-      "type": "series",
-      "name": "Prehistoric Planet",
-      "poster": "https://images.metahub.space/poster/medium/tt10324164/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "description": "Dinosaurs with Apple-sized spectacle.",
-      "genres": [
-        "Documentary",
-        "Nature"
-      ]
-    },
-    {
-      "id": "tt23181388",
-      "type": "series",
-      "name": "Life on Our Planet",
-      "poster": "https://images.metahub.space/poster/medium/tt23181388/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "description": "Morgan Freeman narrates life's 4-billion-year story.",
-      "genres": [
-        "Documentary",
-        "Nature"
-      ]
-    },
-    {
-      "id": "tt9805678",
-      "type": "series",
-      "name": "Frozen Planet II",
-      "poster": "https://images.metahub.space/poster/medium/tt9805678/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt27739990",
       "type": "series",
       "name": "The Americas",
@@ -358,6 +234,66 @@
       "name": "Nature's Great Events",
       "poster": "https://images.metahub.space/poster/medium/tt1380596/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt9805674",
+      "name": "Planet Earth III",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt9805674/img"
+    },
+    {
+      "id": "tt10219322",
+      "name": "A Perfect Planet",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt10219322/img"
+    },
+    {
+      "id": "tt13007904",
+      "name": "Tiny World",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt13007904/img"
+    },
+    {
+      "id": "tt13008036",
+      "name": "Earth at Night in Color",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt13008036/img"
+    },
+    {
+      "id": "tt39453765",
+      "name": "Our Universe",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt39453765/img"
+    },
+    {
+      "id": "tt22180926",
+      "name": "Island of the Sea Wolves",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt22180926/img"
+    },
+    {
+      "id": "tt14040910",
+      "name": "Queens",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt14040910/img"
+    },
+    {
+      "id": "tt31186319",
+      "name": "Secret World of Sound",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt31186319/img"
+    },
+    {
+      "id": "tt29520434",
+      "name": "Incredible Animal Journeys",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt29520434/img"
+    },
+    {
+      "id": "tt26351129",
+      "name": "Secrets of the Elephants",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt26351129/img"
     }
   ]
 }

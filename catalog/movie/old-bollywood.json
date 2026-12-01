@@ -21,7 +21,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt0172684/img",
       "posterShape": "poster",
       "releaseInfo": "1998",
-      "description": "SRK, Kajol, and Rani \u2014 pure 90s nostalgia.",
+      "description": "SRK, Kajol, and Rani — pure 90s nostalgia.",
       "genres": [
         "Bollywood",
         "Drama",
@@ -31,7 +31,7 @@
     {
       "id": "tt0248126",
       "type": "movie",
-      "name": "Kabhi Khushi Kabhie Gham\u2026",
+      "name": "Kabhi Khushi Kabhie Gham…",
       "poster": "https://images.metahub.space/poster/medium/tt0248126/img",
       "posterShape": "poster",
       "releaseInfo": "2001",
@@ -225,34 +225,6 @@
       ]
     },
     {
-      "id": "tt1166100",
-      "type": "movie",
-      "name": "Ghajini",
-      "poster": "https://images.metahub.space/poster/medium/tt1166100/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "description": "A memory-loss revenge thriller.",
-      "genres": [
-        "Bollywood",
-        "Drama",
-        "Romance"
-      ]
-    },
-    {
-      "id": "tt1188996",
-      "type": "movie",
-      "name": "My Name Is Khan",
-      "poster": "https://images.metahub.space/poster/medium/tt1188996/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "description": "Khan sets out to meet the President.",
-      "genres": [
-        "Bollywood",
-        "Drama",
-        "Romance"
-      ]
-    },
-    {
       "id": "tt1562872",
       "type": "movie",
       "name": "Zindagi Na Milegi Dobara",
@@ -265,41 +237,6 @@
         "Drama",
         "Romance"
       ]
-    },
-    {
-      "id": "tt0118983",
-      "type": "movie",
-      "name": "Dil To Pagal Hai",
-      "poster": "https://images.metahub.space/poster/medium/tt0118983/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0150992",
-      "type": "movie",
-      "name": "Hum Dil De Chuke Sanam",
-      "poster": "https://images.metahub.space/poster/medium/tt0150992/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0213890",
-      "type": "movie",
-      "name": "Mohabbatein",
-      "poster": "https://images.metahub.space/poster/medium/tt0213890/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0449999",
-      "type": "movie",
-      "name": "Kabhi Alvida Naa Kehna",
-      "poster": "https://images.metahub.space/poster/medium/tt0449999/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt1024943",
-      "type": "movie",
-      "name": "Om Shanti Om",
-      "poster": "https://images.metahub.space/poster/medium/tt1024943/img",
-      "posterShape": "poster"
     },
     {
       "id": "tt1093370",
@@ -358,25 +295,64 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt5946128",
+      "id": "tt0109555",
+      "name": "Darr",
       "type": "movie",
-      "name": "Dear Zindagi",
-      "poster": "https://images.metahub.space/poster/medium/tt5946128/img",
-      "posterShape": "poster"
+      "poster": "https://images.metahub.space/poster/medium/tt0109555/img"
     },
     {
-      "id": "tt1821480",
+      "id": "tt0164538",
+      "name": "Dil Se..",
       "type": "movie",
-      "name": "Kahaani",
-      "poster": "https://images.metahub.space/poster/medium/tt1821480/img",
-      "posterShape": "poster"
+      "poster": "https://images.metahub.space/poster/medium/tt0164538/img"
     },
     {
-      "id": "tt2181931",
+      "id": "tt0488798",
+      "name": "Welcome",
       "type": "movie",
-      "name": "English Vinglish",
-      "poster": "https://images.metahub.space/poster/medium/tt2181931/img",
-      "posterShape": "poster"
+      "poster": "https://images.metahub.space/poster/medium/tt0488798/img"
+    },
+    {
+      "id": "tt0347473",
+      "name": "Main Hoon Na",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0347473/img"
+    },
+    {
+      "id": "tt0109117",
+      "name": "Andaz Apna Apna",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0109117/img"
+    },
+    {
+      "id": "tt0106333",
+      "name": "Baazigar",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0106333/img"
+    },
+    {
+      "id": "tt0114234",
+      "name": "Rangeela",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0114234/img"
+    },
+    {
+      "id": "tt0110222",
+      "name": "Kabhi Haan Kabhi Naa",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0110222/img"
+    },
+    {
+      "id": "tt0242519",
+      "name": "Hera Pheri",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0242519/img"
+    },
+    {
+      "id": "tt0456144",
+      "name": "Lage Raho Munna Bhai",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0456144/img"
     }
   ]
 }

@@ -20,7 +20,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt9199798/img",
       "posterShape": "poster",
       "releaseInfo": "2018",
-      "description": "Six stories about the human\u2013dog bond. Kleenex advised.",
+      "description": "Six stories about the human–dog bond. Kleenex advised.",
       "genres": [
         "Documentary",
         "Animals"
@@ -72,7 +72,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt0229119/img",
       "posterShape": "poster",
       "releaseInfo": "1996",
-      "description": "Steve Irwin \u2014 \u201cCrikey!\u201d \u2014 the original.",
+      "description": "Steve Irwin — “Crikey!” — the original.",
       "genres": [
         "Documentary",
         "Animals"
@@ -125,136 +125,6 @@
       "posterShape": "poster",
       "releaseInfo": "2008",
       "description": "Sea Shepherd vs. the whaling fleet.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt1538145",
-      "type": "series",
-      "name": "Pit Bulls and Parolees",
-      "poster": "https://images.metahub.space/poster/medium/tt1538145/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "description": "Rescue dogs and second chances in New Orleans.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt1723626",
-      "type": "series",
-      "name": "Bondi Vet",
-      "poster": "https://images.metahub.space/poster/medium/tt1723626/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "description": "Dr. Chris Brown rescues Sydney's animals.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt2136396",
-      "type": "series",
-      "name": "The Incredible Dr. Pol",
-      "poster": "https://images.metahub.space/poster/medium/tt2136396/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "description": "A Michigan vet and a parade of farm animals.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt2197519",
-      "type": "series",
-      "name": "Too Cute!",
-      "poster": "https://images.metahub.space/poster/medium/tt2197519/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "description": "Baby animals \u2014 nothing but baby animals.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt2181679",
-      "type": "series",
-      "name": "Unlikely Animal Friends",
-      "poster": "https://images.metahub.space/poster/medium/tt2181679/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "description": "Friendships that shouldn't work, but do.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt3593456",
-      "type": "series",
-      "name": "Dr. Oakley, Yukon Vet",
-      "poster": "https://images.metahub.space/poster/medium/tt3593456/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "description": "House calls across the Yukon wilderness.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt8343762",
-      "type": "series",
-      "name": "The Secret Life of the Zoo",
-      "poster": "https://images.metahub.space/poster/medium/tt8343762/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "description": "Chester Zoo's animals, filmed up close.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt5815824",
-      "type": "series",
-      "name": "72 Cutest Animals",
-      "poster": "https://images.metahub.space/poster/medium/tt5815824/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "description": "Exactly what the title promises.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt6440422",
-      "type": "series",
-      "name": "The Zoo",
-      "poster": "https://images.metahub.space/poster/medium/tt6440422/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "description": "Behind the scenes at the Bronx Zoo.",
-      "genres": [
-        "Documentary",
-        "Animals"
-      ]
-    },
-    {
-      "id": "tt8994238",
-      "type": "series",
-      "name": "Crikey! It's the Irwins",
-      "poster": "https://images.metahub.space/poster/medium/tt8994238/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "description": "Steve's family carries on at Australia Zoo.",
       "genres": [
         "Documentary",
         "Animals"
@@ -364,6 +234,66 @@
       "name": "The Secret Life of Elephants",
       "poster": "https://images.metahub.space/poster/medium/tt3149940/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt7860116",
+      "name": "Big Cats",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt7860116/img"
+    },
+    {
+      "id": "tt6083928",
+      "name": "Baby Animals in the Wild",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt6083928/img"
+    },
+    {
+      "id": "tt11669950",
+      "name": "Wild Yellowstone",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt11669950/img"
+    },
+    {
+      "id": "tt2189258",
+      "name": "North America",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt2189258/img"
+    },
+    {
+      "id": "tt0329820",
+      "name": "The Crocodile Hunter Diaries",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0329820/img"
+    },
+    {
+      "id": "tt0262950",
+      "name": "Croc Files",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0262950/img"
+    },
+    {
+      "id": "tt1313176",
+      "name": "Dogs 101",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt1313176/img"
+    },
+    {
+      "id": "tt1538039",
+      "name": "Cats 101",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt1538039/img"
+    },
+    {
+      "id": "tt4796084",
+      "name": "Dr. Jeff: Rocky Mountain Vet",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt4796084/img"
+    },
+    {
+      "id": "tt0348507",
+      "name": "Animal Precinct",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0348507/img"
     }
   ]
 }

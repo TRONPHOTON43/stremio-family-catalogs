@@ -231,76 +231,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt0043137",
-      "type": "movie",
-      "name": "Winchester '73",
-      "poster": "https://images.metahub.space/poster/medium/tt0043137/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0056217",
-      "type": "movie",
-      "name": "The Man Who Shot Liberty Valance",
-      "poster": "https://images.metahub.space/poster/medium/tt0056217/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0056085",
-      "type": "movie",
-      "name": "How the West Was Won",
-      "poster": "https://images.metahub.space/poster/medium/tt0056085/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0067411",
-      "type": "movie",
-      "name": "McCabe & Mrs. Miller",
-      "poster": "https://images.metahub.space/poster/medium/tt0067411/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0081071",
-      "type": "movie",
-      "name": "The Long Riders",
-      "poster": "https://images.metahub.space/poster/medium/tt0081071/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0090022",
-      "type": "movie",
-      "name": "Silverado",
-      "poster": "https://images.metahub.space/poster/medium/tt0090022/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0096487",
-      "type": "movie",
-      "name": "Young Guns",
-      "poster": "https://images.metahub.space/poster/medium/tt0096487/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0111756",
-      "type": "movie",
-      "name": "Wyatt Earp",
-      "poster": "https://images.metahub.space/poster/medium/tt0111756/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0114214",
-      "type": "movie",
-      "name": "The Quick and the Dead",
-      "poster": "https://images.metahub.space/poster/medium/tt0114214/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0316356",
-      "type": "movie",
-      "name": "Open Range",
-      "poster": "https://images.metahub.space/poster/medium/tt0316356/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt0800308",
       "type": "movie",
       "name": "Appaloosa",
@@ -334,6 +264,66 @@
       "name": "Hostiles",
       "poster": "https://images.metahub.space/poster/medium/tt5478478/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt0061619",
+      "name": "El Dorado",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0061619/img"
+    },
+    {
+      "id": "tt0075213",
+      "name": "The Shootist",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0075213/img"
+    },
+    {
+      "id": "tt0068421",
+      "name": "The Cowboys",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0068421/img"
+    },
+    {
+      "id": "tt0060862",
+      "name": "The Professionals",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0060862/img"
+    },
+    {
+      "id": "tt10293406",
+      "name": "The Power of the Dog",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt10293406/img"
+    },
+    {
+      "id": "tt0068762",
+      "name": "Jeremiah Johnson",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0068762/img"
+    },
+    {
+      "id": "tt0051411",
+      "name": "The Big Country",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0051411/img"
+    },
+    {
+      "id": "tt0060315",
+      "name": "Django",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0060315/img"
+    },
+    {
+      "id": "tt6412452",
+      "name": "The Ballad of Buster Scruggs",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt6412452/img"
+    },
+    {
+      "id": "tt6878306",
+      "name": "News of the World",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt6878306/img"
     }
   ]
 }

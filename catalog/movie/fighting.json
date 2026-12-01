@@ -7,7 +7,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt0081398/img",
       "posterShape": "poster",
       "releaseInfo": "1980",
-      "description": "De Niro & Scorsese \u2014 heavy, and not for kids.",
+      "description": "De Niro & Scorsese — heavy, and not for kids.",
       "genres": [
         "Drama",
         "Sport"
@@ -72,7 +72,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt0433035/img",
       "posterShape": "poster",
       "releaseInfo": "2011",
-      "description": "Robot boxing \u2014 secretly a sweet dad film.",
+      "description": "Robot boxing — secretly a sweet dad film.",
       "genres": [
         "Drama",
         "Sport"
@@ -124,129 +124,11 @@
       "poster": "https://images.metahub.space/poster/medium/tt0089927/img",
       "posterShape": "poster",
       "releaseInfo": "1985",
-      "description": "Rocky vs. Drago \u2014 peak 80s.",
+      "description": "Rocky vs. Drago — peak 80s.",
       "genres": [
         "Drama",
         "Sport"
       ]
-    },
-    {
-      "id": "tt0097659",
-      "type": "movie",
-      "name": "Kickboxer",
-      "poster": "https://images.metahub.space/poster/medium/tt0097659/img",
-      "posterShape": "poster",
-      "releaseInfo": "1989",
-      "description": "Van Damme trains for revenge in Thailand.",
-      "genres": [
-        "Drama",
-        "Sport"
-      ]
-    },
-    {
-      "id": "tt0174856",
-      "type": "movie",
-      "name": "The Hurricane",
-      "poster": "https://images.metahub.space/poster/medium/tt0174856/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "description": "Denzel as boxer Rubin \u201cHurricane\u201d Carter.",
-      "genres": [
-        "Drama",
-        "Sport"
-      ]
-    },
-    {
-      "id": "tt0248667",
-      "type": "movie",
-      "name": "Ali",
-      "poster": "https://images.metahub.space/poster/medium/tt0248667/img",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "description": "Will Smith becomes Muhammad Ali.",
-      "genres": [
-        "Drama",
-        "Sport"
-      ]
-    },
-    {
-      "id": "tt0352248",
-      "type": "movie",
-      "name": "Cinderella Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0352248/img",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "description": "Depression-era boxing and dignity.",
-      "genres": [
-        "Drama",
-        "Sport"
-      ]
-    },
-    {
-      "id": "tt0479143",
-      "type": "movie",
-      "name": "Rocky Balboa",
-      "poster": "https://images.metahub.space/poster/medium/tt0479143/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "description": "One last fight, thirty years on.",
-      "genres": [
-        "Drama",
-        "Sport"
-      ]
-    },
-    {
-      "id": "tt1125849",
-      "type": "movie",
-      "name": "The Wrestler",
-      "poster": "https://images.metahub.space/poster/medium/tt1125849/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "description": "Mickey Rourke's battered comeback.",
-      "genres": [
-        "Drama",
-        "Sport"
-      ]
-    },
-    {
-      "id": "tt1023111",
-      "type": "movie",
-      "name": "Never Back Down",
-      "poster": "https://images.metahub.space/poster/medium/tt1023111/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "description": "High-school MMA underground.",
-      "genres": [
-        "Drama",
-        "Sport"
-      ]
-    },
-    {
-      "id": "tt6343314",
-      "type": "movie",
-      "name": "Creed II",
-      "poster": "https://images.metahub.space/poster/medium/tt6343314/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "description": "Adonis faces Drago's son.",
-      "genres": [
-        "Drama",
-        "Sport"
-      ]
-    },
-    {
-      "id": "tt0084602",
-      "type": "movie",
-      "name": "Rocky III",
-      "poster": "https://images.metahub.space/poster/medium/tt0084602/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0100507",
-      "type": "movie",
-      "name": "Rocky V",
-      "poster": "https://images.metahub.space/poster/medium/tt0100507/img",
-      "posterShape": "poster"
     },
     {
       "id": "tt11145118",
@@ -352,6 +234,66 @@
       "name": "When We Were Kings",
       "poster": "https://images.metahub.space/poster/medium/tt0118147/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt0416185",
+      "name": "Resurrecting the Champ",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0416185/img"
+    },
+    {
+      "id": "tt0079510",
+      "name": "The Main Event",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0079510/img"
+    },
+    {
+      "id": "tt0078950",
+      "name": "The Champ",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0078950/img"
+    },
+    {
+      "id": "tt0031377",
+      "name": "Golden Boy",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0031377/img"
+    },
+    {
+      "id": "tt0049291",
+      "name": "The Harder They Fall",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0049291/img"
+    },
+    {
+      "id": "tt0049778",
+      "name": "Somebody Up There Likes Me",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0049778/img"
+    },
+    {
+      "id": "tt0312329",
+      "name": "Against the Ropes",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0312329/img"
+    },
+    {
+      "id": "tt0281322",
+      "name": "Undisputed",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0281322/img"
+    },
+    {
+      "id": "tt1156466",
+      "name": "Undisputed III: Redemption",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt1156466/img"
+    },
+    {
+      "id": "tt0117420",
+      "name": "The Quest",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0117420/img"
     }
   ]
 }

@@ -20,7 +20,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt0042114/img",
       "posterShape": "poster",
       "releaseInfo": "1955",
-      "description": "\u201cTo the moon, Alice!\u201d \u2014 Jackie Gleason.",
+      "description": "“To the moon, Alice!” — Jackie Gleason.",
       "genres": [
         "Comedy",
         "Classic TV"
@@ -98,7 +98,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt0057751/img",
       "posterShape": "poster",
       "releaseInfo": "1964",
-      "description": "A three-hour tour\u2026",
+      "description": "A three-hour tour…",
       "genres": [
         "Comedy",
         "Classic TV"
@@ -125,136 +125,6 @@
       "posterShape": "poster",
       "releaseInfo": "1970",
       "description": "Mary Richards makes it after all.",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0068098",
-      "type": "series",
-      "name": "M*A*S*H",
-      "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
-      "posterShape": "poster",
-      "releaseInfo": "1972",
-      "description": "Hawkeye and the 4077th \u2014 funny and moving.",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0083399",
-      "type": "series",
-      "name": "Cheers",
-      "poster": "https://images.metahub.space/poster/medium/tt0083399/img",
-      "posterShape": "poster",
-      "releaseInfo": "1982",
-      "description": "Where everybody knows your name.",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0058812",
-      "type": "series",
-      "name": "Hogan's Heroes",
-      "poster": "https://images.metahub.space/poster/medium/tt0058812/img",
-      "posterShape": "poster",
-      "releaseInfo": "1965",
-      "description": "POWs running rings around the guards.",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0058805",
-      "type": "series",
-      "name": "Get Smart",
-      "poster": "https://images.metahub.space/poster/medium/tt0058805/img",
-      "posterShape": "poster",
-      "releaseInfo": "1965",
-      "description": "Maxwell Smart, Agent 86 \u2014 \u201cMissed it by that much.\u201d",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0066626",
-      "type": "series",
-      "name": "All in the Family",
-      "poster": "https://images.metahub.space/poster/medium/tt0066626/img",
-      "posterShape": "poster",
-      "releaseInfo": "1971",
-      "description": "Archie Bunker changed TV forever.",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0068128",
-      "type": "series",
-      "name": "Sanford and Son",
-      "poster": "https://images.metahub.space/poster/medium/tt0068128/img",
-      "posterShape": "poster",
-      "releaseInfo": "1972",
-      "description": "Fred Sanford and his junkyard kingdom.",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0070992",
-      "type": "series",
-      "name": "Happy Days",
-      "poster": "https://images.metahub.space/poster/medium/tt0070992/img",
-      "posterShape": "poster",
-      "releaseInfo": "1974",
-      "description": "Richie, Fonzie, and 1950s Milwaukee.",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0072519",
-      "type": "series",
-      "name": "The Jeffersons",
-      "poster": "https://images.metahub.space/poster/medium/tt0072519/img",
-      "posterShape": "poster",
-      "releaseInfo": "1975",
-      "description": "Movin' on up to the East Side.",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0074016",
-      "type": "series",
-      "name": "Laverne & Shirley",
-      "poster": "https://images.metahub.space/poster/medium/tt0074016/img",
-      "posterShape": "poster",
-      "releaseInfo": "1976",
-      "description": "Two Milwaukee bottlecappers chase their dreams.",
-      "genres": [
-        "Comedy",
-        "Classic TV"
-      ]
-    },
-    {
-      "id": "tt0077089",
-      "type": "series",
-      "name": "Taxi",
-      "poster": "https://images.metahub.space/poster/medium/tt0077089/img",
-      "posterShape": "poster",
-      "releaseInfo": "1978",
-      "description": "The Sunshine Cab Company \u2014 an all-star cast.",
       "genres": [
         "Comedy",
         "Classic TV"
@@ -364,6 +234,66 @@
       "name": "The Odd Couple",
       "poster": "https://images.metahub.space/poster/medium/tt0065329/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt0063878",
+      "name": "The Brady Bunch",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0063878/img"
+    },
+    {
+      "id": "tt0042116",
+      "name": "The Jack Benny Program",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0042116/img"
+    },
+    {
+      "id": "tt0042111",
+      "name": "The George Burns and Gracie Allen Show",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0042111/img"
+    },
+    {
+      "id": "tt0044230",
+      "name": "The Adventures of Ozzie and Harriet",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0044230/img"
+    },
+    {
+      "id": "tt0050053",
+      "name": "The Real McCoys",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0050053/img"
+    },
+    {
+      "id": "tt0052490",
+      "name": "The Many Loves of Dobie Gillis",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0052490/img"
+    },
+    {
+      "id": "tt0056780",
+      "name": "Petticoat Junction",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0056780/img"
+    },
+    {
+      "id": "tt0055686",
+      "name": "The Lucy Show",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0055686/img"
+    },
+    {
+      "id": "tt0056775",
+      "name": "My Favorite Martian",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0056775/img"
+    },
+    {
+      "id": "tt0062601",
+      "name": "Rowan & Martin's Laugh-In",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0062601/img"
     }
   ]
 }

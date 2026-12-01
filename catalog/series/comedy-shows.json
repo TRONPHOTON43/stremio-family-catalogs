@@ -124,137 +124,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt2467372/img",
       "posterShape": "poster",
       "releaseInfo": "2013",
-      "description": "The 99th precinct \u2014 noice, toit, wholesome.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0092359",
-      "type": "series",
-      "name": "Full House",
-      "poster": "https://images.metahub.space/poster/medium/tt0092359/img",
-      "posterShape": "poster",
-      "releaseInfo": "1987",
-      "description": "Three men, three girls, one San Francisco house.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0101120",
-      "type": "series",
-      "name": "Home Improvement",
-      "poster": "https://images.metahub.space/poster/medium/tt0101120/img",
-      "posterShape": "poster",
-      "releaseInfo": "1991",
-      "description": "Tool Time with Tim Taylor.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0115082",
-      "type": "series",
-      "name": "3rd Rock from the Sun",
-      "poster": "https://images.metahub.space/poster/medium/tt0115082/img",
-      "posterShape": "poster",
-      "releaseInfo": "1996",
-      "description": "Aliens try to pass as a family.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0157246",
-      "type": "series",
-      "name": "Will & Grace",
-      "poster": "https://images.metahub.space/poster/medium/tt0157246/img",
-      "posterShape": "poster",
-      "releaseInfo": "1998",
-      "description": "Will, Grace, Jack, and Karen.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0212671",
-      "type": "series",
-      "name": "Malcolm in the Middle",
-      "poster": "https://images.metahub.space/poster/medium/tt0212671/img",
-      "posterShape": "poster",
-      "releaseInfo": "2000",
-      "description": "A genius kid in a wildly normal family.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0367279",
-      "type": "series",
-      "name": "Arrested Development",
-      "poster": "https://images.metahub.space/poster/medium/tt0367279/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "description": "The Bluths \u2014 rich, ruined, ridiculous.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0496424",
-      "type": "series",
-      "name": "30 Rock",
-      "poster": "https://images.metahub.space/poster/medium/tt0496424/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "description": "Behind the scenes of a sketch show.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0898266",
-      "type": "series",
-      "name": "The Big Bang Theory",
-      "poster": "https://images.metahub.space/poster/medium/tt0898266/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "description": "Sheldon, Leonard, and the gang.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt1439629",
-      "type": "series",
-      "name": "Community",
-      "poster": "https://images.metahub.space/poster/medium/tt1439629/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "description": "A study group becomes a found family.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt3526078",
-      "type": "series",
-      "name": "Schitt's Creek",
-      "poster": "https://images.metahub.space/poster/medium/tt3526078/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "description": "The Roses lose everything but each other.",
+      "description": "The 99th precinct — noice, toit, wholesome.",
       "genres": [
         "Comedy",
         "Sitcom"
@@ -364,6 +234,66 @@
       "name": "One Day at a Time",
       "poster": "https://images.metahub.space/poster/medium/tt5339440/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt0096697",
+      "name": "The Simpsons",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0096697/img"
+    },
+    {
+      "id": "tt1561755",
+      "name": "Bob's Burgers",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt1561755/img"
+    },
+    {
+      "id": "tt0149460",
+      "name": "Futurama",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0149460/img"
+    },
+    {
+      "id": "tt14218830",
+      "name": "Abbott Elementary",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt14218830/img"
+    },
+    {
+      "id": "tt7908628",
+      "name": "What We Do in the Shadows",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt7908628/img"
+    },
+    {
+      "id": "tt5348176",
+      "name": "Barry",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt5348176/img"
+    },
+    {
+      "id": "tt0118375",
+      "name": "King of the Hill",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0118375/img"
+    },
+    {
+      "id": "tt11815682",
+      "name": "Hacks",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt11815682/img"
+    },
+    {
+      "id": "tt11379026",
+      "name": "Ghosts",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt11379026/img"
+    },
+    {
+      "id": "tt13623580",
+      "name": "Reservation Dogs",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt13623580/img"
     }
   ]
 }

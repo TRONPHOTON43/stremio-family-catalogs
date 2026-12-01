@@ -85,7 +85,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt0147800/img",
       "posterShape": "poster",
       "releaseInfo": "1999",
-      "description": "Shakespeare in high school \u2014 charming.",
+      "description": "Shakespeare in high school — charming.",
       "genres": [
         "Romance",
         "Family"
@@ -129,130 +129,6 @@
         "Romance",
         "Family"
       ]
-    },
-    {
-      "id": "tt0077631",
-      "type": "movie",
-      "name": "Grease",
-      "poster": "https://images.metahub.space/poster/medium/tt0077631/img",
-      "posterShape": "poster",
-      "releaseInfo": "1978",
-      "description": "Summer lovin' \u2014 the musical everyone knows.",
-      "genres": [
-        "Romance",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt0098635",
-      "type": "movie",
-      "name": "When Harry Met Sally\u2026",
-      "poster": "https://images.metahub.space/poster/medium/tt0098635/img",
-      "posterShape": "poster",
-      "releaseInfo": "1989",
-      "description": "Can men and women just be friends?",
-      "genres": [
-        "Romance",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt0099653",
-      "type": "movie",
-      "name": "Ghost",
-      "poster": "https://images.metahub.space/poster/medium/tt0099653/img",
-      "posterShape": "poster",
-      "releaseInfo": "1990",
-      "description": "That pottery scene \u2014 Swayze & Moore.",
-      "genres": [
-        "Romance",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt0101414",
-      "type": "movie",
-      "name": "Beauty and the Beast",
-      "poster": "https://images.metahub.space/poster/medium/tt0101414/img",
-      "posterShape": "poster",
-      "releaseInfo": "1991",
-      "description": "A tale as old as time, for all ages.",
-      "genres": [
-        "Romance",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt0114388",
-      "type": "movie",
-      "name": "Sense and Sensibility",
-      "poster": "https://images.metahub.space/poster/medium/tt0114388/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "description": "Jane Austen, Emma Thompson, quiet longing.",
-      "genres": [
-        "Romance",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt0256415",
-      "type": "movie",
-      "name": "Sweet Home Alabama",
-      "poster": "https://images.metahub.space/poster/medium/tt0256415/img",
-      "posterShape": "poster",
-      "releaseInfo": "2002",
-      "description": "Reese Witherspoon chooses between two lives.",
-      "genres": [
-        "Romance",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt0332280",
-      "type": "movie",
-      "name": "The Notebook",
-      "poster": "https://images.metahub.space/poster/medium/tt0332280/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "description": "The modern classic tearjerker.",
-      "genres": [
-        "Romance",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt0414387",
-      "type": "movie",
-      "name": "Pride & Prejudice",
-      "poster": "https://images.metahub.space/poster/medium/tt0414387/img",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "description": "Keira Knightley as Elizabeth Bennet.",
-      "genres": [
-        "Romance",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt0795421",
-      "type": "movie",
-      "name": "Mamma Mia!",
-      "poster": "https://images.metahub.space/poster/medium/tt0795421/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "description": "ABBA, Greece, and three possible dads.",
-      "genres": [
-        "Romance",
-        "Family"
-      ]
-    },
-    {
-      "id": "tt0046250",
-      "type": "movie",
-      "name": "Roman Holiday",
-      "poster": "https://images.metahub.space/poster/medium/tt0046250/img",
-      "posterShape": "poster"
     },
     {
       "id": "tt0047437",
@@ -358,6 +234,66 @@
       "name": "Moonstruck",
       "poster": "https://images.metahub.space/poster/medium/tt0093565/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt0398286",
+      "name": "Tangled",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0398286/img"
+    },
+    {
+      "id": "tt0337563",
+      "name": "13 Going on 30",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0337563/img"
+    },
+    {
+      "id": "tt0343660",
+      "name": "50 First Dates",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0343660/img"
+    },
+    {
+      "id": "tt3783958",
+      "name": "La La Land",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt3783958/img"
+    },
+    {
+      "id": "tt0103639",
+      "name": "Aladdin",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0103639/img"
+    },
+    {
+      "id": "tt0386588",
+      "name": "Hitch",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0386588/img"
+    },
+    {
+      "id": "tt0251127",
+      "name": "How to Lose a Guy in 10 Days",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0251127/img"
+    },
+    {
+      "id": "tt0209475",
+      "name": "The Wedding Planner",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0209475/img"
+    },
+    {
+      "id": "tt0425123",
+      "name": "Just Like Heaven",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0425123/img"
+    },
+    {
+      "id": "tt0832266",
+      "name": "Definitely, Maybe",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0832266/img"
     }
   ]
 }

@@ -7,7 +7,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt0075596/img",
       "posterShape": "poster",
       "releaseInfo": "1977",
-      "description": "One of your reference points \u2014 Jack Tripper's farce.",
+      "description": "One of your reference points — Jack Tripper's farce.",
       "genres": [
         "Comedy",
         "Sitcom"
@@ -46,7 +46,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt0285351/img",
       "posterShape": "poster",
       "releaseInfo": "2001",
-      "description": "Straight from your list \u2014 Jim Belushi's family man.",
+      "description": "Straight from your list — Jim Belushi's family man.",
       "genres": [
         "Comedy",
         "Sitcom"
@@ -72,7 +72,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt1608180/img",
       "posterShape": "poster",
       "releaseInfo": "2010",
-      "description": "Your anchor pick \u2014 Billy Gardell's big-hearted hit.",
+      "description": "Your anchor pick — Billy Gardell's big-hearted hit.",
       "genres": [
         "Comedy",
         "Sitcom"
@@ -111,7 +111,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt10329024/img",
       "posterShape": "poster",
       "releaseInfo": "2019",
-      "description": "From your list \u2014 Detroit meets Nigeria, sweetly.",
+      "description": "From your list — Detroit meets Nigeria, sweetly.",
       "genres": [
         "Comedy",
         "Sitcom"
@@ -125,136 +125,6 @@
       "posterShape": "poster",
       "releaseInfo": "2001",
       "description": "Reba McEntire holds a chaotic family together.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0310460",
-      "type": "series",
-      "name": "George Lopez",
-      "poster": "https://images.metahub.space/poster/medium/tt0310460/img",
-      "posterShape": "poster",
-      "releaseInfo": "2002",
-      "description": "Lopez's family sitcom \u2014 a syndication staple.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0320970",
-      "type": "series",
-      "name": "Still Standing",
-      "poster": "https://images.metahub.space/poster/medium/tt0320970/img",
-      "posterShape": "poster",
-      "releaseInfo": "2002",
-      "description": "High-school sweethearts raising kids their way.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt0369179",
-      "type": "series",
-      "name": "Two and a Half Men",
-      "poster": "https://images.metahub.space/poster/medium/tt0369179/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "description": "The other Lorre giant \u2014 Charlie, Alan, and Jake.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt2712740",
-      "type": "series",
-      "name": "The Goldbergs",
-      "poster": "https://images.metahub.space/poster/medium/tt2712740/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "description": "A loving 80s family, filmed by son Adam.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt3487356",
-      "type": "series",
-      "name": "Black-ish",
-      "poster": "https://images.metahub.space/poster/medium/tt3487356/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "description": "The Johnsons \u2014 funny and sharp.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt4384086",
-      "type": "series",
-      "name": "Life in Pieces",
-      "poster": "https://images.metahub.space/poster/medium/tt4384086/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "description": "One big family, four short stories per episode.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt3986586",
-      "type": "series",
-      "name": "Fuller House",
-      "poster": "https://images.metahub.space/poster/medium/tt3986586/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "description": "The Tanners return \u2014 very parents-friendly.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt5462720",
-      "type": "series",
-      "name": "Kevin Can Wait",
-      "poster": "https://images.metahub.space/poster/medium/tt5462720/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "description": "Kevin James, retired cop, full house.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt6226232",
-      "type": "series",
-      "name": "Young Sheldon",
-      "poster": "https://images.metahub.space/poster/medium/tt6226232/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "description": "Sheldon Cooper grows up in Texas.",
-      "genres": [
-        "Comedy",
-        "Sitcom"
-      ]
-    },
-    {
-      "id": "tt7942794",
-      "type": "series",
-      "name": "The Neighborhood",
-      "poster": "https://images.metahub.space/poster/medium/tt7942794/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "description": "A Midwestern family moves to LA.",
       "genres": [
         "Comedy",
         "Sitcom"
@@ -364,6 +234,66 @@
       "name": "Family Reunion",
       "poster": "https://images.metahub.space/poster/medium/tt9153270/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt0088526",
+      "name": "The Golden Girls",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0088526/img"
+    },
+    {
+      "id": "tt0088527",
+      "name": "Growing Pains",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0088527/img"
+    },
+    {
+      "id": "tt0106080",
+      "name": "The Nanny",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0106080/img"
+    },
+    {
+      "id": "tt0103484",
+      "name": "Mad About You",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0103484/img"
+    },
+    {
+      "id": "tt0111945",
+      "name": "The Drew Carey Show",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0111945/img"
+    },
+    {
+      "id": "tt0273855",
+      "name": "My Wife and Kids",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0273855/img"
+    },
+    {
+      "id": "tt0285341",
+      "name": "The Bernie Mac Show",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0285341/img"
+    },
+    {
+      "id": "tt0255734",
+      "name": "Grounded for Life",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0255734/img"
+    },
+    {
+      "id": "tt0312081",
+      "name": "8 Simple Rules",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0312081/img"
+    },
+    {
+      "id": "tt0083413",
+      "name": "Family Ties",
+      "type": "series",
+      "poster": "https://images.metahub.space/poster/medium/tt0083413/img"
     }
   ]
 }

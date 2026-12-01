@@ -7,7 +7,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt22022452/img",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "description": "Pixar's giant hit \u2014 perfect for the whole family.",
+      "description": "Pixar's giant hit — perfect for the whole family.",
       "genres": [
         "Popular"
       ]
@@ -31,7 +31,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "description": "A robot raises a gosling \u2014 parents love this one.",
+      "description": "A robot raises a gosling — parents love this one.",
       "genres": [
         "Popular"
       ]
@@ -55,7 +55,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt21692408/img",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "description": "Po is back \u2014 easy, funny, family-safe.",
+      "description": "Po is back — easy, funny, family-safe.",
       "genres": [
         "Popular"
       ]
@@ -91,7 +91,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt6166392/img",
       "posterShape": "poster",
       "releaseInfo": "2023",
-      "description": "How the chocolatier got his start \u2014 sweet and musical.",
+      "description": "How the chocolatier got his start — sweet and musical.",
       "genres": [
         "Popular"
       ]
@@ -103,7 +103,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt7510222/img",
       "posterShape": "poster",
       "releaseInfo": "2024",
-      "description": "Gru, the Minions, and a baby \u2014 easy laughs.",
+      "description": "Gru, the Minions, and a baby — easy laughs.",
       "genres": [
         "Popular"
       ]
@@ -113,76 +113,6 @@
       "type": "movie",
       "name": "Barbie",
       "poster": "https://images.metahub.space/poster/medium/tt1517268/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt1630029",
-      "type": "movie",
-      "name": "Avatar: The Way of Water",
-      "poster": "https://images.metahub.space/poster/medium/tt1630029/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt6791350",
-      "type": "movie",
-      "name": "Guardians of the Galaxy Vol. 3",
-      "poster": "https://images.metahub.space/poster/medium/tt6791350/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt15789038",
-      "type": "movie",
-      "name": "Elemental",
-      "poster": "https://images.metahub.space/poster/medium/tt15789038/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt5971474",
-      "type": "movie",
-      "name": "The Little Mermaid",
-      "poster": "https://images.metahub.space/poster/medium/tt5971474/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt6495056",
-      "type": "movie",
-      "name": "Migration",
-      "poster": "https://images.metahub.space/poster/medium/tt6495056/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt11304740",
-      "type": "movie",
-      "name": "Wish",
-      "poster": "https://images.metahub.space/poster/medium/tt11304740/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt13186482",
-      "type": "movie",
-      "name": "Mufasa: The Lion King",
-      "poster": "https://images.metahub.space/poster/medium/tt13186482/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt10954718",
-      "type": "movie",
-      "name": "Dog Man",
-      "poster": "https://images.metahub.space/poster/medium/tt10954718/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt5822536",
-      "type": "movie",
-      "name": "Paddington in Peru",
-      "poster": "https://images.metahub.space/poster/medium/tt5822536/img",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt11655566",
-      "type": "movie",
-      "name": "Lilo & Stitch",
-      "poster": "https://images.metahub.space/poster/medium/tt11655566/img",
       "posterShape": "poster"
     },
     {
@@ -289,6 +219,66 @@
       "name": "Tron: Ares",
       "poster": "https://images.metahub.space/poster/medium/tt6604188/img",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt6208148",
+      "name": "Snow White",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt6208148/img"
+    },
+    {
+      "id": "tt7068946",
+      "name": "The Accountant 2",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt7068946/img"
+    },
+    {
+      "id": "tt14107334",
+      "name": "The Running Man",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt14107334/img"
+    },
+    {
+      "id": "tt31868189",
+      "name": "Happy Gilmore 2",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt31868189/img"
+    },
+    {
+      "id": "tt12001534",
+      "name": "The Thursday Murder Club",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt12001534/img"
+    },
+    {
+      "id": "tt1312221",
+      "name": "Frankenstein",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt1312221/img"
+    },
+    {
+      "id": "tt7181546",
+      "name": "Ballerina",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt7181546/img"
+    },
+    {
+      "id": "tt30840798",
+      "name": "The Phoenician Scheme",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt30840798/img"
+    },
+    {
+      "id": "tt11214558",
+      "name": "The Smashing Machine",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt11214558/img"
+    },
+    {
+      "id": "tt32916440",
+      "name": "Marty Supreme",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/medium/tt32916440/img"
     }
   ]
 }
